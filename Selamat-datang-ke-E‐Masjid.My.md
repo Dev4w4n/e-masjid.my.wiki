@@ -45,7 +45,7 @@ Antara sumbangan bukan teknikal lain yang boleh juga anda lakukan ialah seperti:
 ### Sponsor/Menaja E-Masjid.My
 E-Masjid.My menyediakan service percuma kepada masjid, walau bagaimanapun, kami tetap memerlukan dana untuk terus hidupkan server-server kami.
 
-Dengan adanya [Github Sponsor](https://github.com/sponsors/Dev4w4n), anda boleh menyumbang secara one-off ataupun secara bulanan.
+Dengan adanya [Github Sponsor](https://github.com/sponsors/Dev4w4n), anda boleh menyumbang secara one-off ataupun secara bulanan. Penggunaan dana akan dilaporkan secara bulanan di channel Discord E-Masjid.My
 
 ### Discord
 Untuk keterangan lanjut, anda boleh menyertai [channel Discord kami.](https://discord.gg/k2zGpWTDpe)
