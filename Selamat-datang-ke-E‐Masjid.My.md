@@ -47,7 +47,6 @@ E-Masjid.My menyediakan service percuma kepada masjid, walau bagaimanapun, kami 
 
 Dengan adanya [Github Sponsor](https://github.com/sponsors/Dev4w4n), anda boleh menyumbang secara one-off ataupun secara bulanan. Penggunaan dana akan dilaporkan secara bulanan di channel Discord E-Masjid.My
 
-### Discord
 Untuk keterangan lanjut, anda boleh menyertai [channel Discord kami.](https://discord.gg/k2zGpWTDpe)
 
 ### Terima kasih
