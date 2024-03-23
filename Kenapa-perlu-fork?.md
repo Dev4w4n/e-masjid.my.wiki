@@ -4,6 +4,6 @@ Bayangkan, jika ada 30 orang contributor ingin menyumbang kod masing-masing, di 
 
 ## TIPS
 
-1. Setelah anda fork repository ini, jangan commit ke main branch, sebaliknya buat satu branch baru "feature-saya" di fork anda sendiri.
+1. Setelah anda fork repository ini, **JANGAN COMMIT KE MAIN BRANCH**, sebaliknya buat satu branch baru "feature-saya" di fork anda sendiri.
 2. Setelah siap kerja gunakan branch "feature-saya" itu untuk submit PR.
 3. Branch main di Fork anda digunakan untuk Sync dari repository utama, atau digunakan sebagai jambatan update.
