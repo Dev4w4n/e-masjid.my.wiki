@@ -27,4 +27,24 @@ Folder utama e-masjid.my mengandungi 4 project yang berbeza.
 
 ## Contoh menyumbang ke project dashboard
 
-Sekiranya anda ingin memulakan kerja untuk dashboard, sila ikut langkah-langkah berikut
+Sekiranya anda ingin memulakan kerja untuk dashboard, sila ikut langkah-langkah berikut:
+
+1. "Right-click" folder dashboard dan pilih "Open in Integrated Terminal"
+
+![Screenshot 2024-03-23 at 11 36 57 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/580c4877-0cf7-49c7-adaf-ac9f44cadde7)
+
+2. Type "code ." , untuk membuka project dashboard di VSCode yang baru
+
+![Screenshot 2024-03-23 at 11 39 01 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/136c8d44-5328-44d0-b88e-00dc73f1cb83)
+
+3. Screenshot di bawah menunjukkan projek dashboard telah di buka.
+
+![Screenshot 2024-03-23 at 11 40 57 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/767772bb-11b9-410f-ad97-3c002f79d092)
+
+4. Buka Docker Desktop, dan hentikan container dashboard-1 supaya port 3000 tidak bertindih dengan projek dashboard anda buka tadi.
+
+<img width="1232" alt="Screenshot 2024-03-23 at 11 41 37 PM" src="https://github.com/Dev4w4n/e-masjid.my/assets/11247162/cabbee88-6e48-416c-a52f-5273995f23c5">
+
+5. Anda boleh memulakan kerja di projek dashboard ini dengan, npm install && npm start.
+
+![Screenshot 2024-03-23 at 11 46 02 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/69b70ff0-2099-4adf-90af-10427e046c81)
