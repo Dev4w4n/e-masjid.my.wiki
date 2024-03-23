@@ -8,7 +8,7 @@ Setelah siap _POC system_ pada Disember 2023, ada yang memberi idea untuk menjua
 
 Akhirnya, saya mengambil keputusan untuk _open-source_ kan projek ini dan saya telah memanggil sahabat-sahabat terdekat untuk membantu saya.
 
-Saya percaya saudara/saudari juga ingin membuat amal jariah, jadi mari kita bergotong-royong bersama-sama saya untuk menyiapkan projek ini.
+Saya percaya saudara/saudari juga ingin membuat amal jariah, jadi marilah bergotong-royong bersama-sama saya untuk menyiapkan projek ini.
 
 # Bagaimana cara untuk contribute?
 
