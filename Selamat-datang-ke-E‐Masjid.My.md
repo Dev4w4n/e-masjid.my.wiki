@@ -30,7 +30,7 @@ Jika anda ingin membuat sumbangan dari segi teknikal pula, kami memerlukan:
 7. Graphic designer
 8. DevOps
 
-Saya ingin menjadikan penyumbangan kepada projek mudah dan telus, sama ada dengan:
+Kami ingin menjadikan penyumbangan kepada projek mudah dan telus, sama ada dengan:
 * Melaporkan bugs
 * Menghantar pembetulan
 * Mencadangkan ciri baru
