@@ -17,7 +17,7 @@ Cara termudah untuk contribute ialah dengan mewar-warkan tentang projek ini kepa
 Anda boleh:
 1. Like & Share [Facebook E-Masjid.My](https://www.facebook.com/profile.php?id=61557025656004)
 2. Share [Landing Page E-Masjid.My](https://e-masjid.my/)
-3. Star & Share [Github E-Masjid.My](https://github.com/Dev4w4n/e-masjid.my)
+3. Star & Fork [Github E-Masjid.My](https://github.com/Dev4w4n/e-masjid.my)
 
 ### Teknikal
 Jika anda ingin membuat sumbangan dari segi teknikal pula, kami memerlukan:
