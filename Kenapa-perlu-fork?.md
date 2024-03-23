@@ -5,6 +5,6 @@ ini akan mengundang 30 feature branch dan menyebabkan pengurusan branch yang tid
 
 ## TIPS
 
-1. Setelah anda _fork repository _ini, **JANGAN COMMIT KE MAIN BRANCH ANDA**, sebaliknya buat satu _branch_ baru "feature-saya" di fork anda sendiri.
+1. Setelah anda _fork repository_ ini, **JANGAN COMMIT KE MAIN BRANCH ANDA**, sebaliknya buat satu _branch_ baru "feature-saya" di fork anda sendiri.
 2. Setelah siap kerja gunakan branch "feature-saya" itu untuk hantarkan _Pull Request_.
 3. _Branch_ main di _Fork_ anda digunakan untuk _Sync_ dari repository utama, atau digunakan sebagai jambatan update untuk mendapatkan perubahan kod terkini ke _fork repository_ anda.
