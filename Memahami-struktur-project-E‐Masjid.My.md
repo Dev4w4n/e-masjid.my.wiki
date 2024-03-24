@@ -14,7 +14,7 @@ Setelah proses penyediaan ini selesai, anda akan memperolehi keputusan seperti s
 ![Screenshot 2024-03-23 at 11 18 29 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/2e096cb5-8d1d-443e-a93b-28b22bba0651)
 
 
-## Pengerangan folder-folder e-masjid.my
+## Penerangan folder-folder e-masjid.my
 Folder utama e-masjid.my mengandungi 4 project yang berbeza.
 
 ![Screenshot 2024-03-23 at 11 19 51 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/3ebfb880-9a62-4e46-8f2e-77e048646c43)
