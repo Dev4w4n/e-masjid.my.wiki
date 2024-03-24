@@ -41,6 +41,7 @@ Kami ingin menjadikan penyumbangan kepada projek mudah dan telus, sama ada denga
 Antara sumbangan bukan teknikal lain yang boleh juga anda lakukan ialah seperti:
 1. Mencadangkan sistem ini untuk kegunaan masjid anda
 2. Menjadi orang tengah antara E-Masjid.My dengan masjid anda (requirement gathering)
+3. Menyumbang idea/input/pendapat di https://github.com/Dev4w4n/e-masjid.my/discussions
 
 ### Sponsor/Menaja E-Masjid.My
 E-Masjid.My menyediakan service percuma kepada masjid, walau bagaimanapun, kami tetap memerlukan dana untuk terus hidupkan server-server kami.
