@@ -2,7 +2,7 @@
 
 Nama saya Rohaizan, seorang Software Engineer yang bekerja di sebuah syarikat MNC tempatan.
 
-Saya juga seorang Setiausaha masjid di Masjid Jamek Sungai Rambai, Bukit Mertajam, yang ingin memberi impak positif ke atas perlantikan saya ini.
+Saya juga seorang Setiausaha di Masjid Jamek Sungai Rambai, Bukit Mertajam, yang ingin memberi impak positif ke atas perlantikan saya ini.
 
 Setelah siap _POC system_ pada Disember 2023, ada yang memberi idea untuk menjual sistem ini, ada juga yang berkata ini adalah saham akhirat.
 
