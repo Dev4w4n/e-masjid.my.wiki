@@ -3,11 +3,12 @@ Screenshot di bawah menunjukkan folder project e-masjid.my setelah di clone ke k
 ![Screenshot 2024-03-23 at 11 10 57 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/419c5040-6413-4f7a-aecb-9e3b9b1d9617)
 
 ## Memulakan development environment
-Kebiasaannya, developer harus menggunakan terminal VSCode untuk memulakan "development environment", seperti screenshot di bawah.
+Kebiasaannya, developer harus menggunakan terminal VSCode untuk memulakan "development environment", taip
+```
+docker compose up -d
+```
 
-![Screenshot 2024-03-23 at 11 15 39 PM](https://github.com/Dev4w4n/e-masjid.my/assets/11247162/4a877ba7-c6d6-4c09-8414-a4d9459af0ab)
-
-Proses ini mengambil masa lebih kurang 1 ke 2 minit bergantung kepada keupayaan kamputer anda.
+Proses ini mengambil masa lebih kurang 1 ke 2 minit bergantung kelajuan internet.
 
 Setelah proses penyediaan ini selesai, anda akan memperolehi keputusan seperti screenshot di bawah.
 
